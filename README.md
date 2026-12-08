@@ -36,7 +36,7 @@ Or copy the folder into your project's `.claude/skills/` for a project-scoped sk
 
 **Claude.ai / Cowork**
 
-On this repo page, click **Code → Download ZIP**, then upload that zip as a skill in Settings → Capabilities → Skills. No need to unzip it.
+On this repo page, click **Code → Download ZIP**, then upload that zip where you add skills in Claude. No need to unzip it.
 
 ## Use
 
