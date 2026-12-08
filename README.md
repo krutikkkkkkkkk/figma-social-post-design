@@ -36,7 +36,7 @@ Or copy the folder into your project's `.claude/skills/` for a project-scoped sk
 
 **Claude.ai / Cowork**
 
-Download `figma-social-post-design.skill` from the latest release and upload it in Settings, or zip the folder and upload that.
+On this repo page, click **Code → Download ZIP**, then upload that zip as a skill in Settings → Capabilities → Skills. No need to unzip it.
 
 ## Use
 
