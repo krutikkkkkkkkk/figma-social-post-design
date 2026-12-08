@@ -26,7 +26,13 @@ If you could swap the text between two posts and nothing looks wrong, the posts 
 
 ## Install
 
-**Claude Code**
+**Any agent (Claude Code, Cursor, Codex and more), recommended**
+
+```bash
+npx skills add krutikkkkkkkkk/figma-social-post-design
+```
+
+**Claude Code, manual**
 
 ```bash
 git clone https://github.com/krutikkkkkkkkk/figma-social-post-design.git ~/.claude/skills/figma-social-post-design
